@@ -1,16 +1,17 @@
-Export-Excel
+# Export-Excel
     
-RESUME
+## RESUME
     Exports data to an Excel worksheet.
          
-DESCRIPTION
-    Exports data to an Excel file and where possible tries to convert numbers in text fields so Excel recognizes them as numbers instead of text. After all: Excel 
-    is a spreadsheet program used for number manipulation and calculations. The parameter -NoNumberConversion * can be used if number conversion is not desired.
+## DESCRIPTION
+    Exports data to an Excel file and where possible tries to convert numbers in text fields so Excel recognizes them as numbers instead of text.
+    After all: Excel is a spreadsheet program used for number manipulation and calculations. 
+    The parameter -NoNumberConversion * can be used if number conversion is not desired.
     
-SORTIES
+## SORTIES
     OfficeOpenXml.ExcelPackage
     
-NOTES
+## EXEMPLES
     
     
         
