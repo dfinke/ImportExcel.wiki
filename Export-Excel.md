@@ -13,14 +13,12 @@
     
 ## EXEMPLES
     
-    
-        
-    
 ### EXAMPLE 1
     
 ´´´
-Get-Process | Export-Excel .\Test.xlsx -show
+  Get-Process | Export-Excel .\Test.xlsx -show
 ´´´
+
     
     Export all the processes to the Excel file 'Test.xlsx' and open the file immediately.
     -------------------------- EXAMPLE 2 --------------------------
