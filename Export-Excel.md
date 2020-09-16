@@ -16,7 +16,7 @@
 ### EXAMPLE 1
     
 ´´´
-  Get-Process | Export-Excel .\Test.xlsx -show
+   Get-Process | Export-Excel .\Test.xlsx -show
 ´´´
 
     
