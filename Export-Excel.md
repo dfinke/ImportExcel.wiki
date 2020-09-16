@@ -15,10 +15,15 @@
     
 ### EXAMPLE 1
     
-´´´powershell
+```powershell
    Get-Process | Export-Excel .\Test.xlsx -show
-´´´
+```
 
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
     
     Export all the processes to the Excel file 'Test.xlsx' and open the file immediately.
     -------------------------- EXAMPLE 2 --------------------------
