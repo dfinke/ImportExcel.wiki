@@ -15,7 +15,7 @@
     
 ### EXAMPLE 1
     
-´´´
+´´´powershell
    Get-Process | Export-Excel .\Test.xlsx -show
 ´´´
 
