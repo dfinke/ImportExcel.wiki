@@ -11,7 +11,7 @@
 ## SORTIES
     OfficeOpenXml.ExcelPackage
     
-## EXEMPLES
+## EXAMPLES
     
 ### EXAMPLE 1
     
@@ -20,7 +20,7 @@
 ```
 Export all the processes to the Excel file 'Test.xlsx' and open the file immediately.
     
-    
+```powershell
     -------------------------- EXAMPLE 2 --------------------------
     
     PS\> $ExcelParams = @{
@@ -257,7 +257,7 @@ Export all the processes to the Excel file 'Test.xlsx' and open the file immedia
     
 LIENS CONNEXES
     https://github.com/dfinke/ImportExcel https://github.com/dfinke/ImportExcel
-
+```
 
 
 
